@@ -246,8 +246,8 @@ The entries under the heading "Setup" are filled in this tab, e.g. for the Conne
 Um DB-Utils in Ihr Projekt zu integrieren und zu verwenden, müssen Sie (für jede
 Datenbank, die Sie unterstützen möchten)
 * Stellen Sie eine Projekt-Local `-DBUtilsResolver-` -Klasse bereit.
-* Stellen Sie eine Projekt-Local `-Klasse „DbUtilsStartEventBean” und eine
-  Klasse „` ” bereit.
+* Stellen Sie eine Projekt-Local
+  `-Klasse „DbUtilsStartEventBean” und eine Klasse „` ” bereit.
 * Erstellen Sie einen Startprozess, der die DB-Utils-GUI aufruft.
 * Erstellen Sie ein Programm, das mit „ `” DbUtilsStartEventBean startet.`
 * Überprüfen Sie die Konfiguration.
@@ -288,8 +288,8 @@ des Projekts sichern sollten!
 
 ### Programm erstellen Start
 
-Erstellen Sie einen Programmstart, der die Projekte „ `” und
-„DbUtilsStartEventBean”` (siehe unten) verwendet.
+Erstellen Sie einen Programmstart, der die Projekte „
+`” und „DbUtilsStartEventBean”` (siehe unten) verwendet.
 
 ![Process Start Event Bean](images/starteventbean.png)
 
